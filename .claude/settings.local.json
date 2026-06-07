@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node shot.mjs)",
+      "Bash(node -e ' *)",
+      "Bash(pkill -f \"chrome.exe.*verify\")",
+      "Bash(rm -rf shots4 shots5 verify4.mjs verify5.mjs .chrome-profile-verify4 .chrome-profile-verify5)",
+      "Bash(rm -rf shots6 verify6.mjs .chrome-profile-verify6)",
+      "Bash(node *)"
+    ]
+  }
+}
